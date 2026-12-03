@@ -244,6 +244,7 @@ p { margin: 0; }
 }
 .card h3 { font-size: 1.7rem; margin-bottom: 8px; }
 .card p:last-child { color: var(--muted); }
+.card em { font-family: var(--serif); font-style: italic; }
 .card.is-hidden { display: none; }
 .catalog-note { color: var(--muted); }
 
